@@ -1,0 +1,145 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+.tintuc {
+    padding: 0 15px 60px 15px;
+    /* width: 1250px;
+    margin: 0 auto; */
+}
+.title  {
+    display: block;
+}
+.content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.content__item {
+    margin-top: 20px;
+    width: 32%;
+    box-shadow: 0 0 4px rgba(0,0,0,.12);
+    transition: box-shadow .35s ease;
+}
+.content__item:hover {
+    box-shadow: 0 0 9px rgba(0,0,0,.2);
+}
+
+.content__item:hover .content__item-img__background {
+    visibility: visible;
+    opacity: 1;
+}
+
+.content__item-img {
+    width: 100%;
+    position: relative;
+    height: 273px;
+}
+.content__item-img img {
+    width: 100%;
+    height: 100%;
+}
+.content__item-img__background {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.content__item-img__background span {
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+.content__item-time {
+    background-color: #fff;
+    position: absolute;
+    top: 10px;
+    left: 12px;
+}
+.content__item-time-day {
+    padding: 10px 12px;
+    text-align: center;
+    line-height: 22px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.content__item-box {
+    position: absolute;
+    bottom: -10px;
+    left: 10px;
+    right: 10px;
+}
+.content__item-box-text {
+    text-align: center;
+    display: block;
+}
+.content__item-box-text a {
+    background-color: #83B735;
+    color: #fff;
+    padding: 5px 15px;
+    letter-spacing: .3px;
+    font-weight: 550;
+    font-size: 12px;
+}
+.text-bottom {
+    text-align: center;
+    padding: 25px;
+}
+.text-bottom-1 {
+    margin-bottom: 20px;
+}
+.text-bottom-1 h3 {
+    display: block;
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #2d2a2a;
+    font-family: Poppins, Arial, Helvetica, sans-serif;
+}
+.text-bottom-1 h3:hover {
+    color: #83B735;
+}
+.text-bottom-2 {
+    margin-bottom: 15px;
+}
+.text-bottom-2 p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+}
+.text-bottom-3 {
+    padding-bottom: 10px;
+}
+
+.text-bottom-3:hover .text-bottom-3__cham{
+    visibility: visible;
+    opacity: 1;
+}
+
+.text-bottom-3 span {
+    color: #83B735;
+    font-size: 20px;
+}
+
+.text-bottom-3__cham {
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    visibility: hidden;
+}
